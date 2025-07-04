@@ -1,7 +1,6 @@
 Welcome to the HybridHashScanner wiki!
 <html>
 <body>
-<!--StartFragment--><h1 id="hybridhashscanner-wiki" class="atx">HybridHashScanner Wiki</h1>
 <h2 id="introduction" class="atx">Introduction</h2>
 <p>HybridHashScanner is a command-line utility engineered for security analysts to perform hash-based threat intelligence lookups across multiple services: MISP, CIRCL Hashlookup, OTX, Kaspersky, and VirusTotal. It leverages a modular architecture with SQLite caching, multithreading, and optional Tor integration to enhance performance and anonymity.</p>
 <h3 id="key-features" class="atx">Key Features</h3>
